@@ -1,0 +1,43 @@
+name: "Foto ou fachada"
+description: "Mande a foto de uma fachada ou de um lugar público (sua, ou com licença livre)."
+title: "[Foto] "
+labels: ["foto/fachada"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Comércio que manda a foto da fachada ganha um mês de anúncio grátis no jogo** (veja o README).
+        Regras da foto: **sem rosto de pessoa, sem placa de carro**, sem criança. Tire de manhã cedo ou com a rua vazia.
+        Foto sua: você aceita publicar em CC BY 4.0. Foto de outra pessoa: só com licença livre (CC0, CC BY, CC BY-SA) e o link de onde veio.
+  - type: input
+    id: lugar
+    attributes: { label: "Qual lugar", placeholder: "Sorveteria da Sepé, Rua Sepé, 2050" }
+    validations: { required: true }
+  - type: textarea
+    id: foto
+    attributes: { label: "A foto", description: "Arraste a imagem aqui (até 1600 px no lado maior é o ideal)." }
+    validations: { required: true }
+  - type: dropdown
+    id: origem
+    attributes:
+      label: De quem é a foto
+      options: ["Minha (eu tirei e libero em CC BY 4.0)", "De outra pessoa, com licença livre (ponho o link abaixo)"]
+    validations: { required: true }
+  - type: input
+    id: credito
+    attributes: { label: "Crédito", description: "Como quer aparecer no selo 'Ajudou a construir' (nome ou apelido), ou autor e link da licença livre." }
+    validations: { required: true }
+  - type: dropdown
+    id: comercio
+    attributes:
+      label: É a fachada do seu comércio?
+      options: ["Não", "Sim: quero o mês de anúncio grátis (a equipe chama pelo GitHub para combinar)"]
+  - type: checkboxes
+    id: regras
+    attributes:
+      label: Combinado
+      options:
+        - label: "A foto não mostra rosto de ninguém nem placa de carro."
+          required: true
+        - label: "Não aparece criança."
+          required: true

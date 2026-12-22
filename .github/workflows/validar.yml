@@ -1,0 +1,36 @@
+name: Validar lugares e modelos
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Testes do validador
+        run: npm run teste
+      - name: Esquema, licença, tamanho, triângulos e privacidade
+        run: npm run validar
+      - name: gltf-transform inspect (modelos)
+        run: |
+          shopt -s globstar nullglob
+          for f in modelos/**/*.glb; do
+            echo "::group::$f"; npx gltf-transform inspect "$f" --format md; echo "::endgroup::"
+          done
+      - name: Varredura de segredos (gitleaks)
+        run: |
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.24.3/gitleaks_8.24.3_linux_x64.tar.gz | tar xz gitleaks
+          ./gitleaks git --redact --no-banner .

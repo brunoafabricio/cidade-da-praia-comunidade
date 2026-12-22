@@ -1,0 +1,36 @@
+{
+  "id": "praca-ramiro-correa",
+  "nome": "Praça Ramiro Corrêa (praça de Xangri-Lá)",
+  "tipo": "zona",
+  "endereco": "Centro de Xangri-Lá, de frente para a Av. Paraguassu",
+  "lat": -29.8004,
+  "lng": -50.0394,
+  "confianca": "a-confirmar",
+  "fonte": "OpenStreetMap (polígono da praça)",
+  "cidade": "xangri-la",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Praça central: miolo de piso vermelho, pista de skate e playground. Vai ser reformada em 2027.",
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Confirmar se é a praça central",
+    "Foto livre do chão",
+    "Pista de skate"
+  ]
+}

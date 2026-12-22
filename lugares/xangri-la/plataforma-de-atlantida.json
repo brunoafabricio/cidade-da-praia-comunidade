@@ -1,0 +1,62 @@
+{
+  "id": "plataforma-de-atlantida",
+  "nome": "Plataforma de Atlântida",
+  "tipo": "marco",
+  "endereco": "Fim da Av. Central, beira-mar de Atlântida",
+  "lat": -29.7859469,
+  "lng": -50.0232463,
+  "confianca": "osm",
+  "fonte": "OSM way 391007095; https://www.jornaldocomercio.com/jornal-cidades/2026/09/1263751-estudo-aponta-viabilidade-para-recuperar-a-plataforma-de-atlantida.html",
+  "osm": 391007095,
+  "cidade": "xangri-la",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Plataforma de pesca de 350 m. Interditada desde 10/2023: parte desabou. No jogo ninguém anda nela.",
+  "extra": {
+    "comprimento": 350,
+    "trecho_caido": [
+      205,
+      252
+    ],
+    "estado": "Interditada desde 10/2023: parte desabou e levou o restaurante da ponta. Estudo da UFRGS (09/2026) diz que tem conserto; sem obra contratada.",
+    "placa": [
+      "INTERDITADA",
+      "DESDE 10/2023 · NÃO ENTRE"
+    ]
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "referencias": [
+    {
+      "titulo": "Plataforma vista da praia",
+      "url": "https://commons.wikimedia.org/wiki/File:Plataforma_Mar%C3%ADtima_de_Atl%C3%A2ntida_20260107_(04).jpg",
+      "autor": "Rkieferbaum",
+      "licenca": "CC-BY-SA-4.0"
+    },
+    {
+      "titulo": "Plataforma, outro ângulo",
+      "url": "https://commons.wikimedia.org/wiki/File:Plataforma_Mar%C3%ADtima_de_Atl%C3%A2ntida_20260107_(02).jpg",
+      "autor": "Rkieferbaum",
+      "licenca": "CC-BY-SA-4.0"
+    }
+  ],
+  "o_que_falta": [
+    "Foto livre sem pessoas de perto",
+    "Modelo da ruína (≤ 40 mil triângulos)"
+  ]
+}

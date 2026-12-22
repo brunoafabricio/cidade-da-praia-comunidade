@@ -1,0 +1,34 @@
+{
+  "id": "igreja-nossa-senhora-do-loreto",
+  "nome": "Igreja Nossa Senhora do Loreto",
+  "tipo": "marco",
+  "endereco": "Guará, Xangri-Lá",
+  "lat": -29.76976,
+  "lng": -50.05182,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap",
+  "cidade": "xangri-la",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Marco do Guará.",
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Foto livre da fachada"
+  ]
+}

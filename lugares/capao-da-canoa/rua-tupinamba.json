@@ -1,0 +1,32 @@
+{
+  "id": "rua-tupinamba",
+  "nome": "Rua Tupinambá: lojas e bares",
+  "tipo": "zona",
+  "endereco": "Rua Tupinambá, do camelódromo à Paraguassu",
+  "lat": -29.75905,
+  "lng": -50.0157,
+  "confianca": "osm",
+  "fonte": "OSM (rua); lojas: lista de 22/12 com nome genérico",
+  "ordem": 2,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

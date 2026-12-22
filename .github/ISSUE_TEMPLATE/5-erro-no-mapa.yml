@@ -1,0 +1,16 @@
+name: "Erro no mapa"
+description: "Lugar no lugar errado, nome errado, rua que não existe, algo que mudou."
+title: "[Erro] "
+labels: ["erro no mapa"]
+body:
+  - type: input
+    id: onde
+    attributes: { label: "Onde (lugar ou link do jogo)", placeholder: "https://cidadedapraia.tech/jogo/?capao=praca-do-farol" }
+    validations: { required: true }
+  - type: textarea
+    id: oque
+    attributes: { label: "O que está errado e como é de verdade", description: "Um print do jogo ajuda muito (sem nome de outros jogadores)." }
+    validations: { required: true }
+  - type: input
+    id: fonte
+    attributes: { label: "Como você sabe (opcional)", placeholder: "Moro perto / notícia / OpenStreetMap" }

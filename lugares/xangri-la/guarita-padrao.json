@@ -1,0 +1,69 @@
+{
+  "id": "guarita-padrao",
+  "nome": "Guarita de guarda-vidas (padrão)",
+  "tipo": "marco",
+  "endereco": "Beira-mar, uma a cada ~500 m",
+  "lat": -29.779,
+  "lng": -50.02,
+  "confianca": "a-confirmar",
+  "fonte": "https://estado.rs.gov.br/eduardo-leite-lanca-programa-para-revitalizar-guaritas-e-destina-recursos-a-saude-na-operacao-verao-2026-2027",
+  "cidade": "xangri-la",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Torre vermelha com escada, varanda e número. A numeração no jogo é ilustrativa. Em 11/2026 o estado lançou a padronização de 252 guaritas: o modelo 2026 ainda falta.",
+  "extra": {
+    "espaco_m": 500,
+    "bandeiras": [
+      {
+        "cor": "#2f9e44",
+        "nome": "verde",
+        "quer_dizer": "mar bom para o banho"
+      },
+      {
+        "cor": "#f2c418",
+        "nome": "amarela",
+        "quer_dizer": "cuidado: correnteza ou ondas"
+      },
+      {
+        "cor": "#d6332b",
+        "nome": "vermelha",
+        "quer_dizer": "perigo: não entre no mar"
+      }
+    ]
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "referencias": [
+    {
+      "titulo": "Guarita de madeira (Oásis, Tramandaí)",
+      "url": "https://commons.wikimedia.org/wiki/File:Guarita_Central_da_praia_de_O%C3%A1sis_-_Tramanda%C3%AD_-_RS._2021.jpg",
+      "autor": "Henriqueleo12",
+      "licenca": "CC-BY-SA-4.0"
+    },
+    {
+      "titulo": "Guarita de alvenaria (Imbé)",
+      "url": "https://commons.wikimedia.org/wiki/File:Guarita_de_Guarda_Vidas_na_Praia_de_Imb%C3%A9.jpg",
+      "autor": "Ricardosdag",
+      "licenca": "CC-BY-SA-4.0"
+    }
+  ],
+  "o_que_falta": [
+    "Modelo 3D da guarita padrão 2026 (CC0 ou CC BY)",
+    "Numeração real das guaritas de Atlântida"
+  ]
+}

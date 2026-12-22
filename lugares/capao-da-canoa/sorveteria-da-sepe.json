@@ -1,0 +1,32 @@
+{
+  "id": "sorveteria-da-sepe",
+  "nome": "Sorveteria da Sepé",
+  "tipo": "fachada",
+  "endereco": "Rua Sepé, 2050, Centro",
+  "lat": -29.761,
+  "lng": -50.01579,
+  "confianca": "web",
+  "fonte": "OpenStreetMap (node 11622170011)",
+  "ordem": 8,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

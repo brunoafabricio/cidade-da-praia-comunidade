@@ -1,0 +1,53 @@
+{
+  "id": "parque-eolico-de-osorio",
+  "nome": "Parque Eólico de Osório",
+  "tipo": "zona",
+  "endereco": "Osório, horizonte oeste",
+  "lat": -29.9216,
+  "lng": -50.31239,
+  "confianca": "web",
+  "fonte": "https://www.jornaldocomercio.com/economia/2026/11/1268812-pioneiro-no-brasil-parque-eolico-de-osorio-completa-20-anos-e-projeta-mais-16-de-operacao.html",
+  "cidade": "osorio",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "148 aerogeradores. No jogo é fundo: só a silhueta girando no horizonte.",
+  "fotos": {
+    "frente": "fotos/osorio/parque-eolico-de-osorio-1.webp",
+    "creditos": [
+      {
+        "arquivo": "fotos/osorio/parque-eolico-de-osorio-1.webp",
+        "autor": "Paulo rsmenezes",
+        "licenca": "CC-BY-SA-3.0-BR",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Parque_e%C3%B3lico_de_Os%C3%B3rio_01.JPG",
+        "o_que_mostra": "As torres de perto",
+        "sem_rosto": true,
+        "sem_placa": true
+      },
+      {
+        "arquivo": "fotos/osorio/parque-eolico-de-osorio-2.webp",
+        "autor": "Eduardo Fonseca",
+        "licenca": "CC-BY-2.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Eolic_Park_in_Osorio_2008.jpg",
+        "o_que_mostra": "As torres vistas da estrada",
+        "sem_rosto": true,
+        "sem_placa": true
+      }
+    ]
+  },
+  "o_que_falta": [
+    "Silhueta leve de aerogerador (CC0)"
+  ]
+}

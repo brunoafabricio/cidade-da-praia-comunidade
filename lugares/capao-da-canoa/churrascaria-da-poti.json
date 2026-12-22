@@ -1,0 +1,33 @@
+{
+  "id": "churrascaria-da-poti",
+  "nome": "Churrascaria da Poti",
+  "tipo": "fachada",
+  "endereco": "Av. Poti, 749",
+  "lat": -29.76099,
+  "lng": -50.02268,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap (way 863875638)",
+  "osm": 863875638,
+  "ordem": 23,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

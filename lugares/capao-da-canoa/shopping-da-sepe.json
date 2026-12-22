@@ -1,0 +1,32 @@
+{
+  "id": "shopping-da-sepe",
+  "nome": "Shopping da Sepé",
+  "tipo": "fachada",
+  "endereco": "Rua Sepé, 1896 e Rua Pindorama, 208, Centro",
+  "lat": -29.76005,
+  "lng": -50.01498,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap (relation 7909762)",
+  "ordem": 4,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

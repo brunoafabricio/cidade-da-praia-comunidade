@@ -1,0 +1,33 @@
+{
+  "id": "galeria-da-paraguassu",
+  "nome": "Galeria da Paraguassu e o restaurante buffet",
+  "tipo": "fachada",
+  "endereco": "Av. Paraguassu, 2021, Centro",
+  "lat": -29.75916,
+  "lng": -50.01859,
+  "confianca": "provavel",
+  "fonte": "OpenStreetMap (way 653280887 (galeria))",
+  "osm": 653280887,
+  "ordem": 14,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

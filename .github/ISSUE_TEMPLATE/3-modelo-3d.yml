@@ -1,0 +1,24 @@
+name: "Modelo 3D"
+description: "Ofereça ou peça um modelo 3D (guarita, banca, fachada genérica, quiosque...)."
+title: "[Modelo] "
+labels: ["modelo 3d"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Limites (o CI confere): **.glb até 2 MB**, **até 40 mil triângulos**, texturas **até 1024×1024**, licença **CC0 ou CC BY** e **obra sua**
+        (nada baixado de site de modelos com licença fechada). Estilo do jogo: low poly, cores chapadas, sem marca nem logo.
+  - type: input
+    id: oque
+    attributes: { label: "O que é o modelo", placeholder: "Guarita de guarda-vidas padrão 2026" }
+    validations: { required: true }
+  - type: dropdown
+    id: tipo
+    attributes: { label: "Você vai fazer ou está pedindo?", options: ["Vou fazer (ou já fiz)", "Estou pedindo para alguém fazer"] }
+    validations: { required: true }
+  - type: dropdown
+    id: licenca
+    attributes: { label: "Licença", options: ["CC0 (domínio público)", "CC BY 4.0 (com meu crédito)"] }
+  - type: textarea
+    id: refs
+    attributes: { label: "Referências", description: "Links de fotos com licença livre, medidas, cores." }

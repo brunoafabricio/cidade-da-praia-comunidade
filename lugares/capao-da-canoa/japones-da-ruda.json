@@ -1,0 +1,33 @@
+{
+  "id": "japones-da-ruda",
+  "nome": "Restaurante japonês da Rudá",
+  "tipo": "fachada",
+  "endereco": "Av. Rudá, 537",
+  "lat": -29.7562,
+  "lng": -50.01707,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap (way 1396695571)",
+  "osm": 1396695571,
+  "ordem": 18,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

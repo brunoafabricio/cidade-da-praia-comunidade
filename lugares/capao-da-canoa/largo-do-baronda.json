@@ -1,0 +1,34 @@
+{
+  "id": "largo-do-baronda",
+  "nome": "Largo do Baronda (palco)",
+  "tipo": "marco",
+  "endereco": "Beira-mar, Centro",
+  "lat": -29.7611275,
+  "lng": -50.0132838,
+  "confianca": "osm",
+  "fonte": "OSM node 12511114659; shows e Capão Fest (prefeitura)",
+  "ordem": 21,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Foto livre do palco"
+  ]
+}

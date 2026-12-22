@@ -1,0 +1,53 @@
+{
+  "id": "morro-da-borussia",
+  "nome": "Morro da Borússia",
+  "tipo": "zona",
+  "endereco": "Osório",
+  "lat": -29.88183,
+  "lng": -50.28825,
+  "confianca": "web",
+  "fonte": "https://www.jornaldocomercio.com/jornal-cidades/2026/09/1262836-rampa-de-voo-livre-em-morro-de-osorio-passa-por-reforma.html",
+  "cidade": "osorio",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Mirante e rampa de voo livre a ~400 m de altura. Ideia: minijogo de parapente.",
+  "fotos": {
+    "frente": "fotos/osorio/morro-da-borussia-1.webp",
+    "creditos": [
+      {
+        "arquivo": "fotos/osorio/morro-da-borussia-1.webp",
+        "autor": "Larissa Fraga",
+        "licenca": "CC-BY-3.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Plataforma_de_voo_livre_-Morro_da_Borussia-Osorio_-_panoramio.jpg",
+        "o_que_mostra": "Vista da rampa de voo livre",
+        "sem_rosto": true,
+        "sem_placa": true
+      },
+      {
+        "arquivo": "fotos/osorio/morro-da-borussia-2.webp",
+        "autor": "caetano051068",
+        "licenca": "CC-BY-SA-3.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Mirante_Morro_da_Bor%C3%BAssia_-_Os%C3%B3rio_RS_-_panoramio.jpg",
+        "o_que_mostra": "Vista do mirante",
+        "sem_rosto": true,
+        "sem_placa": true
+      }
+    ]
+  },
+  "o_que_falta": [
+    "Relevo de Osório"
+  ]
+}

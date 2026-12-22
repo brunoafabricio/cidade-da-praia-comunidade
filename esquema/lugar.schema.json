@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/brunoafabricio/cidade-da-praia-comunidade/blob/main/esquema/lugar.schema.json",
+  "title": "Lugar da Cidade da Praia",
+  "description": "Um lugar real do litoral norte gaúcho no jogo Cidade da Praia. Os campos de 'id' a 'ordem' são os mesmos que o jogo usa hoje (jogo/config/capao-centro.json, lista 'lugares'); os outros são da comunidade (cidade, licença, autores, privacidade). O jogo ignora o que não conhece.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "nome", "tipo", "endereco", "lat", "lng", "confianca", "fonte", "cidade", "categoria", "situacao", "licenca", "autores", "privacidade", "fotos"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60, "description": "Igual ao nome do arquivo, sem .json. Link direto no jogo: ?capao=<id> (Capão)." },
+    "nome": { "type": "string", "minLength": 3, "maxLength": 90, "description": "Lugar público: nome real. Comércio: nome GENÉRICO ('Sorveteria da Sepé'), nunca a marca." },
+    "tipo": { "enum": ["marco", "fachada", "zona"], "description": "marco: o jogo desenha a peça; fachada: prédio do OSM ganha fachada; zona: trecho de rua ou área." },
+    "endereco": { "type": "string", "maxLength": 140, "description": "Endereço de lugar público ou de comércio. Nunca endereço de casa de morador." },
+    "lat": { "type": "number", "minimum": -30.6, "maximum": -29.2 },
+    "lng": { "type": "number", "minimum": -50.7, "maximum": -49.5 },
+    "confianca": { "enum": ["osm", "web", "provavel", "a-confirmar"], "description": "osm; web (2 fontes); provavel (1 fonte); a-confirmar." },
+    "fonte": { "type": "string", "minLength": 3, "maxLength": 400, "description": "De onde veio: OpenStreetMap (id), link de notícia, prefeitura, visita." },
+    "osm": { "type": "integer", "minimum": 1, "description": "Id do prédio ou área no OpenStreetMap, quando o ponto não cai dentro dele." },
+    "ordem": { "type": "integer", "minimum": 1, "description": "Rota a pé sugerida (Capão)." },
+
+    "cidade": { "enum": ["capao-da-canoa", "xangri-la", "osorio", "tramandai", "imbe", "torres", "cidreira", "balneario-pinhal", "arroio-do-sal", "terra-de-areia", "maquine"], "description": "Igual à pasta lugares/<cidade>/." },
+    "categoria": { "enum": ["publico", "comercio", "evento", "natureza"], "description": "Não existe categoria para casa de morador: casa particular não entra." },
+    "situacao": { "enum": ["pesquisado", "falta-modelo", "no-jogo"] },
+    "descricao": { "type": "string", "maxLength": 400 },
+    "licenca": { "const": "CC-BY-4.0", "description": "Dados e textos deste arquivo: CC BY 4.0." },
+    "autores": {
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "additionalProperties": false, "required": ["nome"],
+        "properties": { "nome": { "type": "string", "minLength": 2, "maxLength": 60, "description": "Nome ou apelido que vai no selo 'Ajudou a construir'." }, "github": { "type": "string", "pattern": "^[A-Za-z0-9-]{1,39}$" } } }
+    },
+    "privacidade": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sem_rosto", "sem_placa", "sem_dado_pessoal", "sem_casa_de_morador"],
+      "description": "Quem manda declara. O CI confere o que dá para conferir; a revisão confere o resto.",
+      "properties": { "sem_rosto": { "const": true }, "sem_placa": { "const": true }, "sem_dado_pessoal": { "const": true }, "sem_casa_de_morador": { "const": true } }
+    },
+    "fotos": {
+      "type": "object", "additionalProperties": false, "required": ["frente"],
+      "properties": {
+        "frente": { "type": "string", "description": "Caminho da foto principal (fotos/<cidade>/<id>-1.webp) ou vazio." },
+        "creditos": { "type": "array", "items": { "$ref": "#/$defs/foto" } }
+      }
+    },
+    "referencias": { "type": "array", "description": "Fotos livres que ficam só como link (têm gente de perto ou carro).",
+      "items": { "type": "object", "additionalProperties": false, "required": ["titulo", "url", "licenca"],
+        "properties": { "titulo": { "type": "string" }, "url": { "type": "string", "pattern": "^https://" }, "autor": { "type": "string" }, "licenca": { "$ref": "#/$defs/licencaFoto" } } } },
+    "modelo": {
+      "type": "object", "additionalProperties": false, "required": ["arquivo", "licenca", "autor"],
+      "properties": {
+        "arquivo": { "type": "string", "pattern": "^modelos/[a-z0-9-]+/[a-z0-9-]+\\.glb$" },
+        "licenca": { "enum": ["CC0-1.0", "CC-BY-4.0"], "description": "Modelo 3D: só CC0 ou CC BY, feito por quem manda." },
+        "autor": { "type": "string", "minLength": 2 },
+        "obra_propria": { "const": true }
+      }
+    },
+    "extra": { "type": "object", "description": "Dados próprios do tipo de lugar que o jogo usa (ex.: comprimento da plataforma, bandeiras da guarita)." },
+    "o_que_falta": { "type": "array", "items": { "type": "string", "maxLength": 160 } }
+  },
+  "$defs": {
+    "licencaFoto": { "enum": ["CC0-1.0", "CC-BY-2.0", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-3.0-BR", "CC-BY-SA-4.0"] },
+    "foto": {
+      "type": "object", "additionalProperties": false,
+      "required": ["arquivo", "autor", "licenca", "pagina", "sem_rosto", "sem_placa"],
+      "properties": {
+        "arquivo": { "type": "string", "pattern": "^fotos/[a-z0-9-]+/[a-z0-9-]+\\.(webp|jpg|png)$" },
+        "autor": { "type": "string", "minLength": 2 },
+        "licenca": { "$ref": "#/$defs/licencaFoto" },
+        "pagina": { "type": "string", "description": "Link da origem (Commons) ou 'obra própria'." },
+        "o_que_mostra": { "type": "string" },
+        "sem_rosto": { "const": true },
+        "sem_placa": { "const": true }
+      }
+    }
+  }
+}

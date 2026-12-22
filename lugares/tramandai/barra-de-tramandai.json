@@ -1,0 +1,54 @@
+{
+  "id": "barra-de-tramandai",
+  "nome": "Barra do Rio Tramandaí",
+  "tipo": "zona",
+  "endereco": "Barra do rio, entre Tramandaí e Imbé",
+  "lat": -29.98081,
+  "lng": -50.12826,
+  "confianca": "osm",
+  "fonte": "https://www.ufrgs.br/site/noticias/parceria-entre-botos-e-pescadores-para-captura-de-peixes-vira-patrimonio-imaterial-do-brasil",
+  "cidade": "tramandai",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Pesca com botos, patrimônio do Brasil (Iphan, 03/2026): o boto avisa a hora de jogar a tarrafa.",
+  "fotos": {
+    "frente": "fotos/tramandai/barra-de-tramandai-1.webp",
+    "creditos": [
+      {
+        "arquivo": "fotos/tramandai/barra-de-tramandai-1.webp",
+        "autor": "Ricardosdag",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cidade_de_Tramanda%C3%AD_vista_desde_a_foz_do_Rio_Tramanda%C3%AD.jpg",
+        "o_que_mostra": "A cidade vista da barra do rio",
+        "sem_rosto": true,
+        "sem_placa": true
+      },
+      {
+        "arquivo": "fotos/tramandai/barra-de-tramandai-2.webp",
+        "autor": "Ricardo de Sampaio Dagnino",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Boto_(Tursiops_gephyreus)_no_Rio_Tramanda%C3%AD_20190414_140110119_01.jpg",
+        "o_que_mostra": "O boto no Rio Tramandaí",
+        "sem_rosto": true,
+        "sem_placa": true
+      }
+    ]
+  },
+  "o_que_falta": [
+    "Cena da barra (passeio fora do mapa)",
+    "Ideia de minijogo da tarrafa"
+  ]
+}

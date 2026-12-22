@@ -1,0 +1,53 @@
+{
+  "id": "praca-do-farol",
+  "nome": "Praça do Farol, o Antigo Farol e a feirinha",
+  "tipo": "marco",
+  "endereco": "Praça do Farol, Centro",
+  "lat": -29.76253,
+  "lng": -50.01516,
+  "confianca": "osm",
+  "fonte": "OSM: Praça do Farol (way 490226165) e Antigo Farol (node 5131130968)",
+  "ordem": 22,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "fotos/capao-da-canoa/praca-do-farol-1.webp",
+    "creditos": [
+      {
+        "arquivo": "fotos/capao-da-canoa/praca-do-farol-1.webp",
+        "autor": "Ezarate",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FaroCapaodaCanoa-Brasil.jpg",
+        "o_que_mostra": "O antigo farol listrado",
+        "sem_rosto": true,
+        "sem_placa": true
+      },
+      {
+        "arquivo": "fotos/capao-da-canoa/praca-do-farol-2.webp",
+        "autor": "Ezarate",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Farodelaplaza-CapaodaCanoa.jpg",
+        "o_que_mostra": "O farol na praça",
+        "sem_rosto": true,
+        "sem_placa": true
+      }
+    ]
+  },
+  "o_que_falta": [
+    "Feirinha de artesanato à noite"
+  ]
+}

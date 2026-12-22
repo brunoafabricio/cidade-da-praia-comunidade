@@ -1,0 +1,35 @@
+{
+  "id": "matriz-lourdes",
+  "nome": "Igreja Matriz Nossa Senhora de Lourdes",
+  "tipo": "marco",
+  "endereco": "Rua Andirá, Centro",
+  "lat": -29.76139,
+  "lng": -50.01785,
+  "confianca": "osm",
+  "fonte": "OSM way 553629136",
+  "ordem": 11,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Foto livre da fachada e da torre",
+    "Modelo da torre (marco de quem anda no centro)"
+  ]
+}

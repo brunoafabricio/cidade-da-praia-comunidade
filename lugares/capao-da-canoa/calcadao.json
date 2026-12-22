@@ -1,0 +1,51 @@
+{
+  "id": "calcadao",
+  "nome": "Calçadão da Beira-Mar",
+  "tipo": "marco",
+  "endereco": "Calçadão da praia, em frente ao Largo do Baronda",
+  "lat": -29.76113,
+  "lng": -50.01328,
+  "confianca": "osm",
+  "fonte": "OSM: Calçadão Praia de Capão da Canoa (pedonal) e Largo do Baronda (node 12511114659)",
+  "ordem": 20,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "fotos/capao-da-canoa/calcadao-1.webp",
+    "creditos": [
+      {
+        "arquivo": "fotos/capao-da-canoa/calcadao-1.webp",
+        "autor": "Misael Betlinski",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_-_1.jpg",
+        "o_que_mostra": "Calçadão ao entardecer: piso ondulado e postes altos",
+        "sem_rosto": true,
+        "sem_placa": true
+      },
+      {
+        "arquivo": "fotos/capao-da-canoa/calcadao-2.webp",
+        "autor": "Misael Betlinski",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_-_2.jpg",
+        "o_que_mostra": "Calçadão à noite",
+        "sem_rosto": true,
+        "sem_placa": true
+      }
+    ]
+  },
+  "o_que_falta": []
+}

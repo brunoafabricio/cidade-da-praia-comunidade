@@ -1,0 +1,32 @@
+{
+  "id": "loja-de-casa-paraguassu",
+  "nome": "Loja de casa do antigo shopping da Paraguassu",
+  "tipo": "fachada",
+  "endereco": "Av. Paraguassu, 2280, Centro",
+  "lat": -29.7614,
+  "lng": -50.0189,
+  "confianca": "web",
+  "fonte": "pesquisa pública da equipe (22/12/2026)",
+  "ordem": 17,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bar-da-paraguassu",
+  "nome": "Bar e restaurante da Paraguassu",
+  "tipo": "fachada",
+  "endereco": "Av. Paraguassu, 3384",
+  "lat": -29.77032,
+  "lng": -50.02381,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap (node 12499360201)",
+  "ordem": 29,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

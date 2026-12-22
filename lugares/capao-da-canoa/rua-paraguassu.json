@@ -1,0 +1,32 @@
+{
+  "id": "rua-paraguassu",
+  "nome": "Av. Paraguassu: as lojas grandes",
+  "tipo": "zona",
+  "endereco": "Av. Paraguassu, do 1614 ao 2839",
+  "lat": -29.762012,
+  "lng": -50.019205,
+  "confianca": "osm",
+  "fonte": "OSM (rua); lojas: lista de 22/12 com nome genérico",
+  "ordem": 12,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

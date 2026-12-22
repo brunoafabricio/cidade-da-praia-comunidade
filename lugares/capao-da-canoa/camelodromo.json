@@ -1,0 +1,35 @@
+{
+  "id": "camelodromo",
+  "nome": "Praça dos Camelôs (camelódromo)",
+  "tipo": "marco",
+  "endereco": "Rua Tupinambá, 228 (esquina com a Rua Pindorama), Centro",
+  "lat": -29.75935,
+  "lng": -50.01451,
+  "confianca": "osm",
+  "fonte": "OSM way 547903453 (camelódromo) e 547903454 (pracinha); ~56 bancas (blog de imobiliária)",
+  "ordem": 1,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Modelo da banca com toldo (balcão, arara, mercadoria sem marca)",
+    "Pracinha com parquinho (sem o pergolado, que caiu em 07/2025)"
+  ]
+}

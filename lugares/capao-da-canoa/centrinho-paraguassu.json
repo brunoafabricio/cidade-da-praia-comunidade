@@ -1,0 +1,32 @@
+{
+  "id": "centrinho-paraguassu",
+  "nome": "Centrinho da Av. Paraguassu",
+  "tipo": "zona",
+  "endereco": "Av. Paraguassu, do nº 1865 ao 2336",
+  "lat": -29.75928,
+  "lng": -50.01769,
+  "confianca": "osm",
+  "fonte": "OSM: prédios com número na avenida (1865, 1881 a Prefeitura, 2008, 2336)",
+  "ordem": 13,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

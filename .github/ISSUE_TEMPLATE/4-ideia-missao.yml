@@ -1,0 +1,16 @@
+name: "Ideia de missão"
+description: "Uma missão ou minijogo que combina com um lugar real (pechincha no camelódromo, foto do pôr do sol...)."
+title: "[Missão] "
+labels: ["ideia de missão"]
+body:
+  - type: input
+    id: lugar
+    attributes: { label: "Em que lugar", placeholder: "Praça do Farol" }
+    validations: { required: true }
+  - type: textarea
+    id: missao
+    attributes: { label: "Como seria a missão", description: "Começo, o que a pessoa faz, como termina. Curto está ótimo." }
+    validations: { required: true }
+  - type: input
+    id: premio
+    attributes: { label: "Prêmio (opcional)", placeholder: "Boné do camelódromo no inventário" }

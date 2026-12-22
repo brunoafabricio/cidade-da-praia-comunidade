@@ -1,0 +1,33 @@
+{
+  "id": "shopping-da-paraguassu",
+  "nome": "Shopping da Paraguassu (com cinema)",
+  "tipo": "fachada",
+  "endereco": "Av. Paraguassu, 2205, Centro",
+  "lat": -29.76055,
+  "lng": -50.01922,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap (way 452240281 (addr: Avenida Paraguassu 2205))",
+  "osm": 452240281,
+  "ordem": 16,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

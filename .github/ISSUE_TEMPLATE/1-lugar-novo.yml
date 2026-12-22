@@ -1,0 +1,39 @@
+name: "Lugar novo"
+description: "Sugira uma praça, rua, igreja, guarita ou outro lugar público que falta no mapa."
+title: "[Lugar] "
+labels: ["lugar novo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Só **lugar público** (praça, rua, igreja, plataforma, guarita, rodoviária) ou **comércio com nome genérico** ("Sorveteria da Sepé").
+        Casa de morador não entra. Não escreva nome de criança, telefone, e-mail nem placa de carro.
+  - type: input
+    id: nome
+    attributes: { label: "Nome do lugar", placeholder: "Praça dos Camelôs" }
+    validations: { required: true }
+  - type: dropdown
+    id: cidade
+    attributes:
+      label: Cidade
+      options: [Capão da Canoa, Xangri-Lá (Atlântida, Rainha do Mar, Guará...), Osório, Tramandaí, Imbé, Outra do litoral norte]
+    validations: { required: true }
+  - type: input
+    id: onde
+    attributes: { label: "Onde fica", description: "Endereço público, esquina ou link do OpenStreetMap / Google Maps.", placeholder: "Rua Tupinambá esquina com a Pindorama" }
+    validations: { required: true }
+  - type: textarea
+    id: porque
+    attributes: { label: "Por que ele é marcante?", description: "O que as pessoas fazem lá, o que tem de especial." }
+  - type: input
+    id: fonte
+    attributes: { label: "Fonte (opcional)", description: "Link de notícia, prefeitura ou OpenStreetMap." }
+  - type: checkboxes
+    id: regras
+    attributes:
+      label: Combinado
+      options:
+        - label: "É um lugar público ou um comércio com nome genérico (não é casa de ninguém)."
+          required: true
+        - label: "Não escrevi dado pessoal (nome de criança, telefone, e-mail, placa)."
+          required: true

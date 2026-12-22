@@ -1,0 +1,36 @@
+{
+  "id": "rodoviaria-de-capao",
+  "nome": "Rodoviária de Capão da Canoa",
+  "tipo": "marco",
+  "endereco": "Centro de Capão da Canoa",
+  "lat": -29.75617,
+  "lng": -50.01947,
+  "confianca": "osm",
+  "fonte": "OSM way 584998228",
+  "osm": 584998228,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Porta de entrada de quem chega de ônibus.",
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Foto livre",
+    "Modelo baixo com plataformas cobertas"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "festival-da-saba",
+  "nome": "Festival da SABA",
+  "tipo": "marco",
+  "endereco": "Portão da SABA, fim da Av. Central, Atlântida",
+  "lat": -29.7808256,
+  "lng": -50.0245372,
+  "confianca": "web",
+  "fonte": "https://sopacultural.com/planeta-atlantida-anuncia-datas-para-edicao-de-2027/",
+  "cidade": "xangri-la",
+  "categoria": "evento",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Festival de verão no fim de janeiro. Evento com marca de terceiro usa nome genérico no jogo.",
+  "extra": {
+    "datas": "29 E 30/01"
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Palco grande e fila (modelo genérico, sem marca)"
+  ]
+}

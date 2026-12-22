@@ -1,0 +1,32 @@
+{
+  "id": "japones-da-ubirajara",
+  "nome": "Restaurante japonês da Ubirajara",
+  "tipo": "fachada",
+  "endereco": "Av. Ubirajara, 542",
+  "lat": -29.76742,
+  "lng": -50.02341,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap (node 12499347812)",
+  "ordem": 26,
+  "cidade": "capao-da-canoa",
+  "categoria": "comercio",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

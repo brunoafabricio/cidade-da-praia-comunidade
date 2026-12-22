@@ -1,0 +1,32 @@
+{
+  "id": "letreiro",
+  "nome": "Letreiro \"Capão da Canoa\"",
+  "tipo": "marco",
+  "endereco": "Beira-mar, junto ao Largo do Baronda, s/n",
+  "lat": -29.7601,
+  "lng": -50.0126,
+  "confianca": "provavel",
+  "fonte": "Buser (coordenada do Google Maps) a ~130 m do Largo do Baronda; um guia diz Praça do Farol: a foto confirma",
+  "ordem": 19,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": []
+}

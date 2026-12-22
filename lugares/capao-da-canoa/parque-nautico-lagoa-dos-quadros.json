@@ -1,0 +1,35 @@
+{
+  "id": "parque-nautico-lagoa-dos-quadros",
+  "nome": "Parque Náutico da Lagoa dos Quadros",
+  "tipo": "zona",
+  "endereco": "Margem da Lagoa dos Quadros, oeste do centro",
+  "lat": -29.75505,
+  "lng": -50.04887,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap",
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Kite, windsurf e vela na lagoa. O pôr do sol é do lado da lagoa.",
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Foto livre",
+    "Deque e gramado da margem"
+  ]
+}

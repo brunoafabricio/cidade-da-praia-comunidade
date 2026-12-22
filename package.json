@@ -1,0 +1,19 @@
+{
+  "name": "cidade-da-praia-comunidade",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Mapa e lugares do jogo Cidade da Praia (litoral norte gaúcho), abertos para a comunidade.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "validar": "node ferramentas/validar.mjs",
+    "teste": "node --test ferramentas/teste-validador.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.1.0",
+    "@gltf-transform/core": "^4.1.0",
+    "@gltf-transform/extensions": "^4.1.0",
+    "ajv": "^8.17.1",
+    "image-size": "^2.0.2"
+  }
+}

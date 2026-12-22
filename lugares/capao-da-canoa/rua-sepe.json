@@ -1,0 +1,44 @@
+{
+  "id": "rua-sepe",
+  "nome": "Rua Sepé: a rua das compras",
+  "tipo": "zona",
+  "endereco": "Rua Sepé, do 1478 ao 2305",
+  "lat": -29.761471,
+  "lng": -50.015953,
+  "confianca": "osm",
+  "fonte": "OSM (rua); lojas: lista de 22/12 com nome genérico",
+  "ordem": 7,
+  "cidade": "capao-da-canoa",
+  "categoria": "publico",
+  "situacao": "no-jogo",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "fotos": {
+    "frente": "fotos/capao-da-canoa/rua-sepe-1.webp",
+    "creditos": [
+      {
+        "arquivo": "fotos/capao-da-canoa/rua-sepe-1.webp",
+        "autor": "Ezarate",
+        "licenca": "CC-BY-SA-4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Adornosnavide%C3%B1os-CapaodaCanoa.jpg",
+        "o_que_mostra": "Enfeites de Natal no centro",
+        "sem_rosto": true,
+        "sem_placa": true
+      }
+    ]
+  },
+  "o_que_falta": [
+    "Fachadas genéricas: moda praia, sorveteria, galeria"
+  ]
+}

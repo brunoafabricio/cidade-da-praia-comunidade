@@ -1,0 +1,34 @@
+{
+  "id": "igreja-nossa-senhora-da-paz",
+  "nome": "Igreja Nossa Senhora da Paz",
+  "tipo": "marco",
+  "endereco": "Rua Piraguá, Atlântida",
+  "lat": -29.77754,
+  "lng": -50.03063,
+  "confianca": "osm",
+  "fonte": "OpenStreetMap",
+  "cidade": "xangri-la",
+  "categoria": "publico",
+  "situacao": "pesquisado",
+  "licenca": "CC-BY-4.0",
+  "autores": [
+    {
+      "nome": "Equipe Cidade da Praia (BF)",
+      "github": "brunoafabricio"
+    }
+  ],
+  "privacidade": {
+    "sem_rosto": true,
+    "sem_placa": true,
+    "sem_dado_pessoal": true,
+    "sem_casa_de_morador": true
+  },
+  "descricao": "Torre que marca o bairro, perto da Av. Central.",
+  "fotos": {
+    "frente": "",
+    "creditos": []
+  },
+  "o_que_falta": [
+    "Foto livre da fachada"
+  ]
+}
